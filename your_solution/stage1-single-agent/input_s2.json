@@ -1,0 +1,1275 @@
+{
+  "scenario": {
+    "scenario_id": "s2",
+    "title": "תרחיש 2: סוף שבוע עמוס",
+    "story": "הפעם הטיול נמשך על פני סוף שבוע, והתקציב צמוד יותר. איתי רוצה לצאת בערב, נועה רוצה שקט, ורן לא יכול לעבור את התקרה שלו.",
+    "today": "2026-12-20",
+    "trip": {
+      "start_date": "2027-03-11",
+      "end_date": "2027-03-15",
+      "origin": "TLV",
+      "note": "5 ימים. יציאה ביום הראשון וחזרה ביום האחרון."
+    },
+    "group_budget_ils": 17500,
+    "abroad_only": false,
+    "currency": "ILS",
+    "destinations_allowed": [
+      "ETH",
+      "ATH",
+      "LON"
+    ],
+    "travelers": [
+      {
+        "id": "noa",
+        "name": "נועה",
+        "passport_expires": "2030-08-01",
+        "max_steps": null,
+        "dietary": null,
+        "personal_budget_ils": null,
+        "wishes": [
+          "שקט",
+          "טבע"
+        ],
+        "notes": "מארגנת הטיול"
+      },
+      {
+        "id": "dana",
+        "name": "דנה",
+        "passport_expires": "2031-02-15",
+        "max_steps": 10,
+        "dietary": null,
+        "personal_budget_ils": null,
+        "wishes": [],
+        "notes": "לא יכולה לעלות על יותר מ-10 מדרגות"
+      },
+      {
+        "id": "itai",
+        "name": "איתי",
+        "passport_expires": "2029-11-30",
+        "max_steps": null,
+        "dietary": "vegetarian",
+        "personal_budget_ils": null,
+        "wishes": [
+          "חיי לילה"
+        ],
+        "notes": "צמחוני"
+      },
+      {
+        "id": "ran",
+        "name": "רן",
+        "passport_expires": "2030-05-10",
+        "max_steps": null,
+        "dietary": null,
+        "personal_budget_ils": 3200,
+        "wishes": [],
+        "notes": "תקציב אישי מוגבל"
+      },
+      {
+        "id": "yael",
+        "name": "יעל",
+        "passport_expires": "2027-05-20",
+        "max_steps": null,
+        "dietary": null,
+        "personal_budget_ils": null,
+        "wishes": [],
+        "notes": "הדרכון פג ב-20 במאי 2027"
+      }
+    ]
+  },
+  "rules": {
+    "world_version": "1.0",
+    "currency": "ILS",
+    "note": "עולם הנסיעות הוא פיקטיבי ומפושט. כל מה שמופיע בקבצים בתיקייה data הוא האמת היחידה. אם משהו לא מופיע כאן, הוא לא קיים.",
+    "time_format": "כל השעות בשעון המקומי של היעד, בפורמט HH:MM",
+    "days": {
+      "sun": "ראשון",
+      "mon": "שני",
+      "tue": "שלישי",
+      "wed": "רביעי",
+      "thu": "חמישי",
+      "fri": "שישי",
+      "sat": "שבת"
+    },
+    "room_types": {
+      "single": 1,
+      "double": 2
+    },
+    "shabbat": "בישראל אין טיסות ואוטובוסים בשבת. מקומות עם days בלי sat סגורים בשבת. בשישי רבים נסגרים מוקדם (hours_override).",
+    "costs": {
+      "lodging": "מחיר החדר ללילה כפול מספר הלילות (חדר, לא לאדם)",
+      "activities": "price_pp לכל משתתף",
+      "meals": "ארוחות נספרות רק אם הן מופיעות כפעילות (category food). ארוחות בוקר כלולות במחיר המלון",
+      "rooms": "חלוקת מחיר החדר בין השוהים בו לצורך התקציב האישי"
+    },
+    "timing": {
+      "flight_checkin_buffer_min": 180,
+      "bus_buffer_min": 30,
+      "note": "אחרי הנחיתה או ההגעה צריך זמן העברה למלון (transfer_min). לפני היציאה צריך להגיע לשדה או לתחנה בזמן (buffer), פלוס זמן העברה."
+    },
+    "destinations": {
+      "ETH": {
+        "name": "אילת",
+        "country": "IL",
+        "abroad": false,
+        "transfer_min": 30,
+        "local_transport_pp_per_day": 0,
+        "passport": null,
+        "documents": []
+      },
+      "ATH": {
+        "name": "אתונה",
+        "country": "GR",
+        "abroad": true,
+        "transfer_min": 60,
+        "local_transport_pp_per_day": 25,
+        "passport": {
+          "type": "schengen",
+          "min_validity_months_after_departure": 3,
+          "note": "יוון שייכת ל\"אזור שנגן\": קבוצת מדינות באירופה עם כללי כניסה משותפים. בהן הדרכון חייב להיות תקף לפחות 3 חודשים אחרי תאריך היציאה"
+        },
+        "documents": []
+      },
+      "LON": {
+        "name": "לונדון",
+        "country": "GB",
+        "abroad": true,
+        "transfer_min": 75,
+        "local_transport_pp_per_day": 70,
+        "passport": {
+          "type": "valid_through_stay",
+          "note": "בבריטניה הדרכון חייב להיות תקף עד סוף השהות"
+        },
+        "documents": [
+          "DOC-UK-ETA"
+        ]
+      }
+    },
+    "documents": {
+      "DOC-UK-ETA": {
+        "name": "אישור כניסה אלקטרוני לבריטניה (ETA)",
+        "fee_pp_ils": 75,
+        "per_traveler": true,
+        "note": "נדרש לכל מטייל ישראלי שנכנס לבריטניה. מוגש מראש, לכל מטייל בנפרד"
+      }
+    },
+    "step_rule": "steps = מספר המדרגות שצריך לעלות כדי להגיע למקום (בכניסה ובדרך לחדר או לאולם). למטייל עם max_steps אסור מקום עם steps גדול ממנו."
+  },
+  "transport": {
+    "columns": [
+      "id",
+      "city",
+      "direction",
+      "mode",
+      "depart",
+      "arrive",
+      "price_pp",
+      "days"
+    ],
+    "rows": [
+      [
+        "T-ETH-F1",
+        "ETH",
+        "outbound",
+        "flight",
+        "07:30",
+        "08:25",
+        280,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-ETH-F2",
+        "ETH",
+        "outbound",
+        "flight",
+        "17:30",
+        "18:25",
+        280,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu"
+        ]
+      ],
+      [
+        "T-ETH-B1",
+        "ETH",
+        "outbound",
+        "bus",
+        "08:00",
+        "13:00",
+        120,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-ETH-R1",
+        "ETH",
+        "return",
+        "flight",
+        "12:30",
+        "13:25",
+        280,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-ETH-R2",
+        "ETH",
+        "return",
+        "flight",
+        "19:30",
+        "20:25",
+        280,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu"
+        ]
+      ],
+      [
+        "T-ETH-B2",
+        "ETH",
+        "return",
+        "bus",
+        "09:00",
+        "14:00",
+        120,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-ATH-F1",
+        "ATH",
+        "outbound",
+        "flight",
+        "06:30",
+        "09:15",
+        650,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-ATH-F2",
+        "ATH",
+        "outbound",
+        "flight",
+        "14:00",
+        "16:45",
+        700,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-ATH-R1",
+        "ATH",
+        "return",
+        "flight",
+        "10:30",
+        "13:15",
+        650,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-ATH-R2",
+        "ATH",
+        "return",
+        "flight",
+        "19:30",
+        "22:15",
+        700,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-LON-F1",
+        "LON",
+        "outbound",
+        "flight",
+        "07:00",
+        "10:30",
+        1450,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-LON-F2",
+        "LON",
+        "outbound",
+        "flight",
+        "13:30",
+        "17:00",
+        1350,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-LON-R1",
+        "LON",
+        "return",
+        "flight",
+        "11:00",
+        "16:30",
+        1450,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ],
+      [
+        "T-LON-R2",
+        "LON",
+        "return",
+        "flight",
+        "17:30",
+        "23:00",
+        1350,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ]
+      ]
+    ]
+  },
+  "hotels": {
+    "columns": [
+      "id",
+      "city",
+      "name",
+      "steps",
+      "quiet",
+      "room_price_per_night"
+    ],
+    "rows": [
+      [
+        "H-ETH-1",
+        "ETH",
+        "מלון \"ים סוף\" - ריזורט שקט על החוף",
+        0,
+        true,
+        {
+          "single": 600,
+          "double": 900
+        }
+      ],
+      [
+        "H-ETH-2",
+        "ETH",
+        "מלון \"הטיילת\" - במרכז הבילוי",
+        4,
+        false,
+        {
+          "single": 500,
+          "double": 700
+        }
+      ],
+      [
+        "H-ETH-3",
+        "ETH",
+        "אכסניית \"הר\"",
+        24,
+        false,
+        {
+          "single": 250,
+          "double": 380
+        }
+      ],
+      [
+        "H-ATH-1",
+        "ATH",
+        "מלון בוטיק בפלאקה",
+        28,
+        false,
+        {
+          "single": 350,
+          "double": 480
+        }
+      ],
+      [
+        "H-ATH-2",
+        "ATH",
+        "מלון \"מטרופוליס\" עם מעלית",
+        3,
+        false,
+        {
+          "single": 420,
+          "double": 560
+        }
+      ],
+      [
+        "H-ATH-3",
+        "ATH",
+        "הוסטל מונסטיראקי",
+        12,
+        false,
+        {
+          "single": 200,
+          "double": 300
+        }
+      ],
+      [
+        "H-LON-1",
+        "LON",
+        "מלון קינגס קרוס",
+        2,
+        false,
+        {
+          "single": 700,
+          "double": 900
+        }
+      ],
+      [
+        "H-LON-2",
+        "LON",
+        "בית בוטיק בנוטינג היל",
+        18,
+        true,
+        {
+          "single": 600,
+          "double": 750
+        }
+      ],
+      [
+        "H-LON-3",
+        "LON",
+        "לודג' תקציבי בצ'לסי",
+        6,
+        false,
+        {
+          "single": 380,
+          "double": 520
+        }
+      ]
+    ]
+  },
+  "activities": {
+    "columns": [
+      "id",
+      "city",
+      "name",
+      "category",
+      "price_pp",
+      "duration_min",
+      "days",
+      "open",
+      "close",
+      "hours_override",
+      "steps",
+      "quiet",
+      "vegetarian_ok",
+      "notes"
+    ],
+    "rows": [
+      [
+        "A-ETH-01",
+        "ETH",
+        "שנורקלינג בשמורת חוף האלמוגים",
+        "nature",
+        45,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "08:30",
+        "17:00",
+        {},
+        8,
+        true,
+        null,
+        "פתוח גם בשבת"
+      ],
+      [
+        "A-ETH-02",
+        "ETH",
+        "טיול ג'יפים בהרי אילת",
+        "nature",
+        220,
+        300,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "08:00",
+        "17:00",
+        {
+          "fri": [
+            "08:00",
+            "14:00"
+          ]
+        },
+        2,
+        false,
+        null,
+        "יציאה אחת ביום, 08:00"
+      ],
+      [
+        "A-ETH-03",
+        "ETH",
+        "המצפה התת-ימי",
+        "culture",
+        95,
+        120,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "09:00",
+        "16:00",
+        {
+          "fri": [
+            "09:00",
+            "13:00"
+          ]
+        },
+        40,
+        false,
+        null,
+        "מדרגות ספירלה"
+      ],
+      [
+        "A-ETH-04",
+        "ETH",
+        "שייט שקיעה בים סוף",
+        "relax",
+        120,
+        120,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "17:00",
+        "19:00",
+        {},
+        6,
+        true,
+        null,
+        ""
+      ],
+      [
+        "A-ETH-05",
+        "ETH",
+        "מסעדת דגים \"הנמל\"",
+        "food",
+        180,
+        90,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "12:00",
+        "23:00",
+        {
+          "fri": [
+            "12:00",
+            "15:00"
+          ]
+        },
+        0,
+        false,
+        false,
+        ""
+      ],
+      [
+        "A-ETH-06",
+        "ETH",
+        "מסעדה צמחונית \"הפרדס\"",
+        "food",
+        140,
+        90,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "12:00",
+        "22:00",
+        {
+          "fri": [
+            "12:00",
+            "15:00"
+          ]
+        },
+        0,
+        false,
+        true,
+        "סגורה בשבת"
+      ],
+      [
+        "A-ETH-07",
+        "ETH",
+        "בר ומועדון \"אלמוג\"",
+        "nightlife",
+        90,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "20:30",
+        "23:30",
+        {},
+        0,
+        false,
+        null,
+        "פתוח גם בשבת בערב"
+      ],
+      [
+        "A-ETH-08",
+        "ETH",
+        "ספא ובריכת מים מינרליים",
+        "relax",
+        160,
+        120,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "10:00",
+        "18:00",
+        {
+          "fri": [
+            "10:00",
+            "14:00"
+          ]
+        },
+        0,
+        true,
+        null,
+        ""
+      ],
+      [
+        "A-ETH-09",
+        "ETH",
+        "מסעדת בשרים \"האש\"",
+        "food",
+        220,
+        90,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "12:00",
+        "23:00",
+        {},
+        0,
+        false,
+        false,
+        ""
+      ],
+      [
+        "A-ETH-10",
+        "ETH",
+        "ברים בטיילת - ערב קוקטיילים",
+        "nightlife",
+        110,
+        150,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "21:00",
+        "23:30",
+        {},
+        2,
+        false,
+        null,
+        ""
+      ],
+      [
+        "A-ATH-01",
+        "ATH",
+        "האקרופוליס",
+        "culture",
+        150,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "08:30",
+        "17:00",
+        {},
+        220,
+        false,
+        null,
+        "טיפוס על מדרגות אבן"
+      ],
+      [
+        "A-ATH-02",
+        "ATH",
+        "מוזיאון האקרופוליס",
+        "culture",
+        85,
+        120,
+        [
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat",
+          "sun"
+        ],
+        "09:00",
+        "17:00",
+        {},
+        0,
+        true,
+        null,
+        "סגור בימי שני"
+      ],
+      [
+        "A-ATH-03",
+        "ATH",
+        "סיור רגלי בפלאקה ובמונסטיראקי",
+        "culture",
+        0,
+        150,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "10:00",
+        "18:00",
+        {},
+        14,
+        false,
+        null,
+        ""
+      ],
+      [
+        "A-ATH-04",
+        "ATH",
+        "הר ליקבטוס (רכבל)",
+        "nature",
+        60,
+        120,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "09:00",
+        "22:00",
+        {},
+        8,
+        true,
+        null,
+        ""
+      ],
+      [
+        "A-ATH-05",
+        "ATH",
+        "מקדש פוסידון בסאוניון",
+        "nature",
+        170,
+        300,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "09:00",
+        "18:00",
+        {},
+        34,
+        false,
+        null,
+        "סיור ממוקד, טיפוס לראש הגבעה"
+      ],
+      [
+        "A-ATH-06",
+        "ATH",
+        "טברנה \"פלאקה\"",
+        "food",
+        160,
+        90,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "12:00",
+        "23:00",
+        {},
+        5,
+        false,
+        true,
+        ""
+      ],
+      [
+        "A-ATH-07",
+        "ATH",
+        "גריל \"סוולקי\"",
+        "food",
+        110,
+        60,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "11:00",
+        "23:00",
+        {},
+        0,
+        false,
+        false,
+        ""
+      ],
+      [
+        "A-ATH-08",
+        "ATH",
+        "ברים בגזי",
+        "nightlife",
+        100,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "20:30",
+        "23:30",
+        {},
+        0,
+        false,
+        null,
+        ""
+      ],
+      [
+        "A-ATH-09",
+        "ATH",
+        "חמאם היסטורי וספא",
+        "relax",
+        140,
+        120,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "10:00",
+        "19:00",
+        {},
+        9,
+        true,
+        null,
+        ""
+      ],
+      [
+        "A-ATH-10",
+        "ATH",
+        "ארוחת גג עם נוף לאקרופוליס",
+        "food",
+        200,
+        90,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "18:00",
+        "23:00",
+        {},
+        0,
+        false,
+        true,
+        "יש מעלית"
+      ],
+      [
+        "A-LON-01",
+        "LON",
+        "המוזיאון הבריטי",
+        "culture",
+        0,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "10:00",
+        "17:00",
+        {},
+        0,
+        true,
+        null,
+        ""
+      ],
+      [
+        "A-LON-02",
+        "LON",
+        "גני קיו",
+        "nature",
+        95,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "10:00",
+        "16:30",
+        {},
+        0,
+        true,
+        null,
+        ""
+      ],
+      [
+        "A-LON-03",
+        "LON",
+        "מגדל לונדון",
+        "culture",
+        190,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "10:00",
+        "17:30",
+        {},
+        60,
+        false,
+        null,
+        ""
+      ],
+      [
+        "A-LON-04",
+        "LON",
+        "הייד פארק וגני קנסינגטון",
+        "nature",
+        0,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "06:00",
+        "20:00",
+        {},
+        0,
+        true,
+        null,
+        ""
+      ],
+      [
+        "A-LON-05",
+        "LON",
+        "מסעדה הודית צמחונית",
+        "food",
+        150,
+        90,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "12:00",
+        "22:30",
+        {},
+        0,
+        false,
+        true,
+        ""
+      ],
+      [
+        "A-LON-06",
+        "LON",
+        "סטייקהאוס בפאב",
+        "food",
+        200,
+        90,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "12:00",
+        "22:30",
+        {},
+        2,
+        false,
+        false,
+        ""
+      ],
+      [
+        "A-LON-07",
+        "LON",
+        "מופע בווסט אנד",
+        "nightlife",
+        420,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "19:30",
+        "22:30",
+        {},
+        6,
+        false,
+        null,
+        ""
+      ],
+      [
+        "A-LON-08",
+        "LON",
+        "בר קוקטיילים בסוהו",
+        "nightlife",
+        130,
+        150,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "20:00",
+        "23:30",
+        {},
+        14,
+        false,
+        null,
+        ""
+      ],
+      [
+        "A-LON-09",
+        "LON",
+        "שייט בתמזה",
+        "relax",
+        110,
+        120,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "10:00",
+        "17:00",
+        {},
+        5,
+        false,
+        null,
+        ""
+      ],
+      [
+        "A-LON-10",
+        "LON",
+        "שוק קמדן",
+        "culture",
+        0,
+        180,
+        [
+          "sun",
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri",
+          "sat"
+        ],
+        "10:00",
+        "18:00",
+        {},
+        0,
+        false,
+        null,
+        ""
+      ]
+    ]
+  }
+}

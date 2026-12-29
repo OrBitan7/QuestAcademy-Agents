@@ -1,0 +1,30 @@
+{
+  "result": {
+    "approved": true,
+    "violations": [],
+    "total": 11600.0,
+    "by_category": {
+      "transport": 2000.0,
+      "lodging": 9600.0,
+      "activities": 0.0,
+      "documents": 0.0,
+      "local_transport": 0.0
+    },
+    "per_traveler": {
+      "noa": 2200.0,
+      "dana": 2200.0,
+      "itai": 2800.0,
+      "ran": 2200.0,
+      "yael": 2200.0
+    },
+    "remaining_group": 5900.0,
+    "remaining_personal": {
+      "noa": null,
+      "dana": null,
+      "itai": null,
+      "ran": 1000.0,
+      "yael": null
+    }
+  },
+  "learned": "Each double room is split between two occupants; transport, local transport and all remaining caps are explicit."
+}

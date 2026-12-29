@@ -1,0 +1,14 @@
+{
+  "result": {
+    "approved": false,
+    "violations": [
+      "passport: yael expires 2027-05-20; ATH requires 2027-06-25",
+      "steps: dana: H-ATH-1 has 28 steps (max 10)",
+      "activity: A-ATH-02 closed on mon",
+      "dietary: itai: A-ATH-07 is not vegetarian friendly",
+      "steps: dana: A-ATH-01 has 220 steps (max 10)",
+      "activity: A-ATH-01 hours/duration invalid on 2027-03-22"
+    ]
+  },
+  "learned": "Independent veto catches multiple simultaneous failures even when the proposal looks plausible."
+}

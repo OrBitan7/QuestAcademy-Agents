@@ -1,0 +1,136 @@
+{
+  "result": {
+    "selected_plan": {
+      "scenario_id": "s2",
+      "status": "feasible",
+      "destination": "ETH",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "transport": [
+        {
+          "transport_id": "T-ETH-B1",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "transport_id": "T-ETH-R2",
+          "date": "2027-03-15",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ETH-1",
+          "check_in": "2027-03-11",
+          "check_out": "2027-03-15",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "ran",
+                "dana"
+              ]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "noa",
+                "yael"
+              ]
+            },
+            {
+              "room_type": "single",
+              "traveler_ids": [
+                "itai"
+              ]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-11",
+          "items": []
+        },
+        {
+          "date": "2027-03-12",
+          "items": []
+        },
+        {
+          "date": "2027-03-13",
+          "items": []
+        },
+        {
+          "date": "2027-03-14",
+          "items": []
+        },
+        {
+          "date": "2027-03-15",
+          "items": []
+        }
+      ],
+      "documents": [],
+      "tradeoffs": []
+    },
+    "decision": {
+      "payload": {
+        "candidates": [
+          {
+            "candidate_index": 0,
+            "destination": "ETH",
+            "hotel_id": "H-ETH-1",
+            "quiet": true,
+            "transport": [
+              "T-ETH-B1",
+              "T-ETH-R2"
+            ],
+            "base_cost": 11600.0,
+            "remaining_group": 5900.0,
+            "usable_minutes": 3870
+          },
+          {
+            "candidate_index": 1,
+            "destination": "ETH",
+            "hotel_id": "H-ETH-2",
+            "quiet": false,
+            "transport": [
+              "T-ETH-B1",
+              "T-ETH-R2"
+            ],
+            "base_cost": 9600.0,
+            "remaining_group": 7900.0,
+            "usable_minutes": 3870
+          }
+        ]
+      },
+      "model": {
+        "source": "qwen3:1.7b",
+        "backend": "llama_cpp",
+        "raw": "{\"candidate_index\": 0, \"reason\": \"Preferred quiet hotel with reasonable prices and usable trip time\"}",
+        "response": {
+          "candidate_index": 0,
+          "reason": "Preferred quiet hotel with reasonable prices and usable trip time"
+        }
+      },
+      "selected_index": 0
+    }
+  },
+  "learned": "Model may rank only approved candidates; quiet preference and candidate index are guarded."
+}

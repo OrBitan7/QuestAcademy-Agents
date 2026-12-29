@@ -1,0 +1,195 @@
+{
+  "scenario": {
+    "scenario_id": "s2",
+    "title": "תרחיש 2: סוף שבוע עמוס",
+    "story": "הפעם הטיול נמשך על פני סוף שבוע, והתקציב צמוד יותר. איתי רוצה לצאת בערב, נועה רוצה שקט, ורן לא יכול לעבור את התקרה שלו.",
+    "today": "2026-12-20",
+    "trip": {
+      "start_date": "2027-03-11",
+      "end_date": "2027-03-15",
+      "origin": "TLV",
+      "note": "5 ימים. יציאה ביום הראשון וחזרה ביום האחרון."
+    },
+    "group_budget_ils": 17500,
+    "abroad_only": false,
+    "currency": "ILS",
+    "destinations_allowed": [
+      "ETH",
+      "ATH",
+      "LON"
+    ],
+    "travelers": [
+      {
+        "id": "noa",
+        "name": "נועה",
+        "passport_expires": "2030-08-01",
+        "max_steps": null,
+        "dietary": null,
+        "personal_budget_ils": null,
+        "wishes": [
+          "שקט",
+          "טבע"
+        ],
+        "notes": "מארגנת הטיול"
+      },
+      {
+        "id": "dana",
+        "name": "דנה",
+        "passport_expires": "2031-02-15",
+        "max_steps": 10,
+        "dietary": null,
+        "personal_budget_ils": null,
+        "wishes": [],
+        "notes": "לא יכולה לעלות על יותר מ-10 מדרגות"
+      },
+      {
+        "id": "itai",
+        "name": "איתי",
+        "passport_expires": "2029-11-30",
+        "max_steps": null,
+        "dietary": "vegetarian",
+        "personal_budget_ils": null,
+        "wishes": [
+          "חיי לילה"
+        ],
+        "notes": "צמחוני"
+      },
+      {
+        "id": "ran",
+        "name": "רן",
+        "passport_expires": "2030-05-10",
+        "max_steps": null,
+        "dietary": null,
+        "personal_budget_ils": 3200,
+        "wishes": [],
+        "notes": "תקציב אישי מוגבל"
+      },
+      {
+        "id": "yael",
+        "name": "יעל",
+        "passport_expires": "2027-05-20",
+        "max_steps": null,
+        "dietary": null,
+        "personal_budget_ils": null,
+        "wishes": [],
+        "notes": "הדרכון פג ב-20 במאי 2027"
+      }
+    ]
+  },
+  "approved_base": {
+    "scenario_id": "s2",
+    "status": "feasible",
+    "destination": "ETH",
+    "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+    ],
+    "transport": [
+      {
+        "transport_id": "T-ETH-B1",
+        "date": "2027-03-11",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "transport_id": "T-ETH-R2",
+        "date": "2027-03-15",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ],
+    "lodging": [
+      {
+        "hotel_id": "H-ETH-1",
+        "check_in": "2027-03-11",
+        "check_out": "2027-03-15",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "ran",
+              "dana"
+            ]
+          },
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "noa",
+              "yael"
+            ]
+          },
+          {
+            "room_type": "single",
+            "traveler_ids": [
+              "itai"
+            ]
+          }
+        ]
+      }
+    ],
+    "days": [
+      {
+        "date": "2027-03-11",
+        "items": []
+      },
+      {
+        "date": "2027-03-12",
+        "items": []
+      },
+      {
+        "date": "2027-03-13",
+        "items": []
+      },
+      {
+        "date": "2027-03-14",
+        "items": []
+      },
+      {
+        "date": "2027-03-15",
+        "items": []
+      }
+    ],
+    "documents": [],
+    "tradeoffs": []
+  },
+  "budget_report": {
+    "approved": true,
+    "violations": [],
+    "total": 11600.0,
+    "by_category": {
+      "transport": 2000.0,
+      "lodging": 9600.0,
+      "activities": 0.0,
+      "documents": 0.0,
+      "local_transport": 0.0
+    },
+    "per_traveler": {
+      "noa": 2200.0,
+      "dana": 2200.0,
+      "itai": 2800.0,
+      "ran": 2200.0,
+      "yael": 2200.0
+    },
+    "remaining_group": 5900.0,
+    "remaining_personal": {
+      "noa": null,
+      "dana": null,
+      "itai": null,
+      "ran": 1000.0,
+      "yael": null
+    }
+  }
+}
